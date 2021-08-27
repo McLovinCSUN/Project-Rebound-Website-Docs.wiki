@@ -1,8 +1,12 @@
 # Step 1
 You will need to contact the current Humanities web developer to request permission. 
-Send them an email using your CSUN email. Please CC both Martha and Lily with the following information:
+
+Include the following information in your request:
+* Send them an email using your CSUN email.
+> Don't forget to CC both Martha and Lily in that email.
 * Name
 * Student ID #
+
 Example Email:
 
 |Contact Infomation |                      |
