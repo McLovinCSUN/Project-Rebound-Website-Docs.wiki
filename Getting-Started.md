@@ -18,10 +18,11 @@ Example Email:
 
 Once you the Hummanities Web Devloper has granted you permission you will have access to PR website.
 
-Login URL:  https://www.csun.edu/saml_login 
+### Login 
+URL:  https://www.csun.edu/saml_login 
 
 ### User name and password
 Your user name and password are the same ones you use for CSUN portal.
 
 Having access to website will look like this:
-![website-access](images/workbenchOne.png)
+![website-access](images/prSite.gif)
